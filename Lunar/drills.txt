@@ -1,0 +1,56 @@
+Future Simple|I’ll [answer] the phone.|Vou atender o telefone.|Decisão tomada ao ouvir o toque. Will pede a forma base.
+Future Continuous|At ten I’ll be [working].|Às dez estarei trabalhando.|Use be e a forma em -ing para a atividade em andamento.
+Going to|Look at the clouds. It’s [going] to rain.|Veja as nuvens. Vai chover.|A previsão parte de uma evidência presente.
+Future in the Past|She knew it [would] take time.|Ela sabia que levaria tempo.|Would projeta o futuro a partir de knew.
+Be about to|We are [about] to leave.|Estamos prestes a sair.|About to indica iminência.
+Be likely to|Prices are [likely] to rise.|É provável que os preços subam.|Likely indica probabilidade.
+Be supposed to|You’re [supposed] to sign here.|Espera-se que você assine aqui.|A expressão indica uma expectativa ou instrução.
+Zero Conditional|If water freezes, it [expands].|Quando a água congela, ela se expande.|Uma regularidade pode usar o presente nas duas orações.
+Unless|[Unless] you hurry, you’ll miss the bus.|A menos que se apresse, perderá o ônibus.|Unless equivale aqui a if you don’t.
+As long as|You can stay as [long] as you like.|Pode ficar quanto tempo quiser.|Aqui indica duração. Em You can stay as long as you help, introduz uma condição.
+Provided that|You can join [provided] that you register.|Pode participar desde que se inscreva.|A condição é necessária para a permissão.
+In case|Take a coat in [case] it gets cold.|Leve um casaco caso esfrie.|A precaução vem antes do possível evento.
+Even if|I’ll go [even] if it rains.|Irei mesmo se chover.|A condição não muda a decisão.
+Wish|I wish I [knew] the answer.|Queria saber a resposta.|O passado de know marca distância da realidade atual.
+If only|If only I [had] listened!|Se ao menos eu tivesse escutado!|Had + particípio sinaliza arrependimento passado.
+Can e could|I [could] swim when I was six.|Eu sabia nadar aos seis anos.|Could indica capacidade geral passada. Can serve para o presente.
+May e might|It [might] rain later.|Talvez chova mais tarde.|May também admite possibilidade. Não existe porcentagem fixa.
+Must e have to|I [had] to leave early yesterday.|Tive que sair cedo ontem.|Use had to para obrigação passada.
+Should|You [should] rest.|Você deveria descansar.|Para sugerir, use should com a forma base.
+Ought to|We ought [to] check first.|Deveríamos conferir primeiro.|Ought recebe to antes do verbo principal.
+Shall|[Shall] we begin?|Vamos começar?|Shall we…? propõe uma decisão conjunta, especialmente no inglês britânico.
+Will e would|[Would] you mind waiting?|Você se importaria de esperar?|Would you mind suaviza o pedido e recebe -ing.
+Need e needn’t|You [needn’t] wait.|Você não precisa esperar.|O modal needn’t dispensa to. Compare com don’t need to wait.
+Dare|She didn’t dare [to] ask.|Ela não ousou perguntar.|Dare como verbo lexical aceita infinitivo com to. Neste contexto também se pode omitir to.
+Might have|He might [have] forgotten.|Talvez ele tenha esquecido.|Hipótese sobre algo anterior.
+Could have|We could have [won].|Poderíamos ter vencido.|O particípio de win expressa aqui uma oportunidade perdida.
+Should have|I should have [called].|Eu deveria ter ligado.|Avaliação retrospectiva de uma ação que não ocorreu.
+Can’t have|She can’t have [seen] us.|Ela não pode ter nos visto.|O falante considera a hipótese incompatível com as evidências.
+Enjoy doing|I enjoy [reading].|Gosto de ler.|Enjoy recebe complemento verbal em -ing.
+Avoid doing|Avoid [driving] at night.|Evite dirigir à noite.|Use a forma em -ing depois de avoid.
+Imagine doing|Imagine [living] here.|Imagine morar aqui.|Living apresenta a situação imaginada.
+Practice doing|We practice [speaking] daily.|Praticamos a fala diariamente.|Practice é verbo nos EUA. No Reino Unido prefira practise como verbo.
+Afford to do|We can’t afford [to] move.|Não temos condições de nos mudar.|Afford liga-se ao infinitivo com to.
+Choose to do|I chose [to] stay.|Escolhi ficar.|Chose é o passado de choose e mantém to.
+Decide to do|We decided [to] wait.|Decidimos esperar.|A ação decidida vem no infinitivo com to.
+Learn to do|She learned [to] drive.|Ela aprendeu a dirigir.|Learn to introduz uma habilidade.
+Begin doing|It began [raining].|Começou a chover.|Began to rain também funciona aqui.
+Remember doing|I remember [locking] the door.|Lembro de ter trancado a porta.|Remember to lock pede que se lembre de fazer a ação.
+Forget to do|I forgot [to] call.|Esqueci de ligar.|I’ll never forget calling you recupera a memória de uma ação realizada.
+Try doing|Try [restarting] the app.|Experimente reiniciar o aplicativo.|Try to restart destaca o esforço para conseguir reiniciar.
+Regret doing|I regret [saying] that.|Arrependo-me de ter dito isso.|I regret to inform you introduz uma notícia desagradável em registro formal.
+Go on to do|She went on [to] discuss costs.|Em seguida, ela passou a discutir custos.|Went on discussing indica continuação do mesmo assunto.
+Noun clauses|[What] he said surprised me.|O que ele disse me surpreendeu.|A oração inteira funciona como sujeito.
+Adverbial clauses|I stayed [because] it was raining.|Fiquei porque estava chovendo.|Because apresenta a causa em uma oração subordinada.
+Question tags|You’re ready, [aren’t] you?|Você está pronto, não está?|Em confirmação comum, inverta a polaridade e repita o auxiliar.
+Subject-verb agreement|Each of them [has] a key.|Cada um deles tem uma chave.|O núcleo each pede singular.
+Determiners|[Both] hands were cold.|As duas mãos estavam frias.|Both considera os dois elementos juntos.
+Adjectives|It was a [quiet] night.|Foi uma noite tranquila.|O adjetivo vem antes do nome que modifica.
+Adverbs|She spoke [quietly].|Ela falou baixinho.|O advérbio modifica a maneira de falar.
+Superlatives|Jo is the [tallest] in the class.|Jo é a pessoa mais alta da turma.|Tall recebe -est no superlativo.
+Singular e plural|The [children] are playing.|As crianças estão brincando.|O plural irregular de child é children.
+Reduced relative clauses|The people [waiting] outside are students.|As pessoas que esperam lá fora são estudantes.|Waiting outside reduz who are waiting outside.
+Compound sentences|I called, [but] nobody answered.|Liguei, mas ninguém atendeu.|But coordena duas orações independentes com contraste.
+Complex sentences|[When] I got home, I called Jo.|Quando cheguei em casa, liguei para Jo.|A oração temporal anteposta costuma ser separada por vírgula.
+Ortografia britânica|What [colour] is it?|De que cor é isso?|No padrão britânico, use colour. Em inglês americano, color.
+Its e it’s|The bird spread [its] wings.|O pássaro abriu as asas.|Its indica posse. It’s contrai it is ou it has.
