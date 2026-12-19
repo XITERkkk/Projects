@@ -1,0 +1,49 @@
+Daily Life|wake up|acordar|I wake up at six.
+Family|cousin|primo ou prima|My cousin lives nearby.
+Relationships|trust|confiança|Trust takes time.
+Food and Drinks|meal|refeição|We shared a meal.
+Animals|wing|asa|The bird hurt its wing.
+Nature|stream|riacho|A stream crosses the valley.
+Weather|forecast|previsão|Check the weather forecast.
+Travel|abroad|no exterior|I studied abroad.
+Transportation|fare|tarifa|How much is the bus fare?
+Education|skill|habilidade|Listening is a skill.
+School and University|degree|diploma universitário|She earned a degree in law.
+Work and Careers|shift|turno|My shift starts at noon.
+Technology|update|atualização|The update fixed the problem.
+Computers|keyboard|teclado|I need a new keyboard.
+Internet|connection|conexão|The connection is slow.
+Social Media|post|publicação|I liked your post.
+Health|appointment|consulta|I have a dental appointment.
+Body Parts|wrist|pulso|My watch fits my wrist.
+Sports|score|placar|What’s the score?
+Entertainment|stage|palco|The actor left the stage.
+Music|chord|acorde|Can you play this chord?
+Movies|plot|enredo|The plot surprised us.
+Games|move|lance|It’s your move.
+Literature|chapter|capítulo|Read the first chapter.
+Politics|election|eleição|The election is next week.
+Economics|demand|demanda|Demand rose in April.
+Business|profit|lucro|The company made a profit.
+Science|evidence|evidência|We need more evidence.
+Psychology|attention|atenção|Pay attention to the pattern.
+Philosophy|belief|crença|What supports that belief?
+Law|right|direito|Everyone has a right to privacy.
+Architecture|arch|arco|We walked under the arch.
+Geography|border|fronteira|The river marks the border.
+History|century|século|The bridge is a century old.
+Environment|waste|desperdício|We reduced food waste.
+Emotions|relief|alívio|What a relief!
+Personality|patient|paciente|She’s patient with beginners.
+Appearance|curly|cacheado|He has curly hair.
+Clothing|sleeve|manga de roupa|My sleeve is wet.
+Household|shelf|prateleira|Put it on the shelf.
+Shopping|receipt|recibo|Keep your receipt.
+Money|change|troco|Here’s your change.
+Time|deadline|prazo final|We met the deadline.
+Numbers|dozen|dúzia|Buy a dozen eggs.
+Colors|shade|tonalidade|I like this shade of blue.
+Directions|straight ahead|em frente|Go straight ahead.
+Communication|reply|resposta|Thanks for your reply.
+Society|community|comunidade|The community built a school.
+Culture|custom|costume|It’s a local custom.
